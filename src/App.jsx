@@ -4,19 +4,8 @@ import PrivateRoute from "./components/PrivateRoute";
 
 // Páginas
 import Login from "./pages/Login";
-
-const Home = () => (
-  <div className="p-10">
-    <h1>Bem-vindo à Home!</h1>
-    <p>Em breve: Votação</p>
-  </div>
-);
-const Admin = () => (
-  <div className="p-10">
-    <h1>Painel Admin</h1>
-    <p>Em breve: CRUD</p>
-  </div>
-);
+import Admin from "./pages/Admin";
+import Home from "./pages/Home";
 
 function App() {
   return (
